@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "payment-status-event-reconcile"
+description = "Payment Status Event Reconcile"
+version = "0.1.0"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+payment-status-event-reconcile = "payment_status_event_reconcile:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["payment_status_event_reconcile"]

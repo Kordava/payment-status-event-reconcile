@@ -1,0 +1,20 @@
+{
+  "events": [
+    {
+      "id": "p1",
+      "status": "accepted"
+    },
+    {
+      "id": "p2",
+      "status": "paid"
+    },
+    {
+      "id": "p2",
+      "status": "paid"
+    },
+    {
+      "id": "p3",
+      "status": "accepted"
+    }
+  ]
+}

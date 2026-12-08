@@ -1,0 +1,26 @@
+{
+  "status": "paid",
+  "confirmations": 1,
+  "journal": [
+    {
+      "event": "p1",
+      "status": "accepted",
+      "effect": "applied"
+    },
+    {
+      "event": "p2",
+      "status": "paid",
+      "effect": "applied"
+    },
+    {
+      "event": "p2",
+      "status": "paid",
+      "effect": "duplicate"
+    },
+    {
+      "event": "p3",
+      "status": "accepted",
+      "effect": "late"
+    }
+  ]
+}
